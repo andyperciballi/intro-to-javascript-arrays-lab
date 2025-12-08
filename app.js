@@ -194,7 +194,7 @@ nums.forEach((num) => {
 });
 
 nums.forEach((num) => {
-  if (num % 5 !== 0 && num % 3 !== 0) {
+  if (num % 5 === 0 && num % 3 !== 0) {
     fizzbuzz.push(num);
   }
 });
@@ -261,7 +261,7 @@ Hint: Be sure to declare and initialize the total variable before the iterations
 Complete Exercise 15 in the space below:
 */
 
-const total = 0;
+let total = 0;
 
 for (let i = 0; i < numArrays.length; i++) {
   for (let j = 0; j < numArrays[i].length; j++) {
